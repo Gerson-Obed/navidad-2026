@@ -28,12 +28,6 @@
 
   <header class="nav" id="nav">
     <a href="#inicio" class="nav__brand">Sesiones <span>2026</span></a>
-    <nav class="nav__links">
-      <a href="#paquetes">Paquetes</a>
-      <a href="#pet-friendly">Pet friendly</a>
-      <a href="#galeria">Galería</a>
-      <a href="#reserva" class="nav__cta">Reservar</a>
-    </nav>
   </header>
 
   <!-- HERO -->
@@ -75,8 +69,8 @@
           </div>
           <div class="pkg__body">
             <p class="eyebrow">Paquete</p>
-            <h3>Ilusión</h3>
-            <p class="price"><span class="cur">Q</span>350<sup>.00</sup></p>
+            <h3 class="reveal" data-anim="flip">Ilusión</h3>
+            <p class="price reveal" data-anim="pop"><span class="cur">Q</span>350<sup>.00</sup></p>
             <ul class="feats">
               <li>5 fotografías digitales y 1 impresa <small>(4×6 pulgadas)</small></li>
               <li>20 min de sesión</li>
@@ -96,8 +90,8 @@
           </div>
           <div class="pkg__body">
             <p class="eyebrow">Paquete</p>
-            <h3>Magia</h3>
-            <p class="price"><span class="cur">Q</span>500</p>
+            <h3 class="reveal" data-anim="flip">Magia</h3>
+            <p class="price reveal" data-anim="pop"><span class="cur">Q</span>500</p>
             <ul class="feats">
               <li>8 fotografías y 2 impresas <small>(4×6 pulgadas)</small></li>
               <li>45 min de sesión</li>
@@ -118,17 +112,17 @@
         <p class="eyebrow">Incluido en Ilusión y Magia</p>
         <h2>¿Qué es <em>PET friendly</em>?</h2>
         <p>Quiere decir que tu mascota es bienvenida en tu sesión. Puede estar contigo en las fotos, ser parte de la familia en el recuerdo y acompañarlos durante toda la sesión.</p>
-        <ul class="pet__list">
-          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Tu mascota es protagonista: aparece en las fotos junto a ustedes.</li>
-          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Puedes llevarla con su pañoleta, gorrito o suéter navideño.</li>
-          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Lleva su correa y un premio o juguete favorito para que se sienta tranquila.</li>
-          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Avísanos si tu mascota es nerviosa y nos adaptamos a su ritmo.</li>
+        <ul class="pet__list" data-stagger>
+          <li class="reveal" data-anim="left"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Tu mascota es protagonista: aparece en las fotos junto a ustedes.</li>
+          <li class="reveal" data-anim="left"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Puedes llevarla con su pañoleta, gorrito o suéter navideño.</li>
+          <li class="reveal" data-anim="left"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Lleva su correa y un premio o juguete favorito para que se sienta tranquila.</li>
+          <li class="reveal" data-anim="left"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Avísanos si tu mascota es nerviosa y nos adaptamos a su ritmo.</li>
         </ul>
       </div>
 
       <div class="pet__photos reveal" data-anim="right">
         <figure class="pet__pic pet__pic--a">
-          <img src="img/foto-05.jpg" width="933" height="1400" alt="Perro con suéter verde y pañoleta roja" loading="lazy">
+          <img src="img/foto-04.jpg" width="1280" height="853" alt="Perro de frente con pañoleta roja" loading="lazy">
         </figure>
         <figure class="pet__pic pet__pic--b">
           <img src="img/foto-02.jpg" width="1280" height="853" alt="Perro gris mirando hacia arriba con pañoleta navideña" loading="lazy">
@@ -147,17 +141,17 @@
       <h2>Así se ven <em>nuestras sesiones</em></h2>
     </header>
 
-    <div class="gallery" data-stagger>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-01.jpg" width="1280" height="853" alt="Familia con su perro junto al árbol" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-02.jpg" width="1280" height="853" alt="Perro mirando hacia arriba con pañoleta navideña" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-03.jpg" width="1400" height="933" alt="Perro con pañoleta frente al árbol iluminado" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-04.jpg" width="1280" height="853" alt="Perro de frente con pañoleta roja" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-05.jpg" width="933" height="1400" alt="Perro con suéter verde y pañoleta" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-06.jpg" width="1400" height="933" alt="Perro sentado sobre cojín junto al árbol" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-07.jpg" width="1400" height="933" alt="Pareja con su perro frente al árbol" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-08.jpg" width="1400" height="933" alt="Pareja con peluche de galleta de jengibre" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-09.jpg" width="853" height="1280" alt="Pareja abrazando peluches navideños" loading="lazy"></button>
-      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-10.jpg" width="1280" height="853" alt="Pareja sonriendo con peluche navideño" loading="lazy"></button>
+    <div class="gallery" data-stagger="5">
+      <button class="gal__item reveal" data-anim="pop" type="button"><img src="img/foto-01.jpg" width="1280" height="853" alt="Familia con su perro junto al árbol" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="flip" type="button"><img src="img/foto-02.jpg" width="1280" height="853" alt="Perro mirando hacia arriba con pañoleta navideña" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="up" type="button"><img src="img/foto-03.jpg" width="1400" height="933" alt="Perro con pañoleta frente al árbol iluminado" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="pop" type="button"><img src="img/foto-04.jpg" width="1280" height="853" alt="Perro de frente con pañoleta roja" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="flip" type="button"><img src="img/foto-05.jpg" width="933" height="1400" alt="Perro con suéter verde y pañoleta" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="up" type="button"><img src="img/foto-06.jpg" width="1400" height="933" alt="Perro sentado sobre cojín junto al árbol" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="pop" type="button"><img src="img/foto-07.jpg" width="1400" height="933" alt="Pareja con su perro frente al árbol" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="flip" type="button"><img src="img/foto-08.jpg" width="1400" height="933" alt="Pareja con peluche de galleta de jengibre" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="up" type="button"><img src="img/foto-09.jpg" width="853" height="1280" alt="Pareja abrazando peluches navideños" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="pop" type="button"><img src="img/foto-10.jpg" width="1280" height="853" alt="Pareja sonriendo con peluche navideño" loading="lazy"></button>
     </div>
   </section>
 

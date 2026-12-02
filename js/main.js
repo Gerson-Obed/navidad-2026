@@ -4,8 +4,10 @@
 
   /* ---------- Stagger: cada hijo entra un poco después que el anterior ---------- */
   document.querySelectorAll('[data-stagger]').forEach(group => {
+    const cols = parseInt(group.dataset.stagger, 10) || 0; // en cuadrículas: el retraso sigue la columna
     [...group.children].forEach((child, i) => {
-      child.style.setProperty('--d', `${i * 120}ms`);
+      const k = cols ? i % cols : i;
+      child.style.setProperty('--d', `${k * 130}ms`);
     });
   });
 
@@ -16,12 +18,10 @@
   } else {
     const io = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
-        }
+        // entra al verse y vuelve a animarse cada vez que reaparece
+        entry.target.classList.toggle('is-visible', entry.isIntersecting);
       });
-    }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
     revealEls.forEach(el => io.observe(el));
   }
 
@@ -29,6 +29,7 @@
   const bar = document.getElementById('scrollProgress');
   const nav = document.getElementById('nav');
   const parallaxEls = [...document.querySelectorAll('[data-speed]')];
+  const photoEls = [...document.querySelectorAll('.pkg__photo img, .gal__item img')];
   let ticking = false;
 
   function onScroll() {
@@ -43,6 +44,14 @@
         parallaxEls.forEach(el => {
           const speed = parseFloat(el.dataset.speed) || 0;
           el.style.transform = `translate3d(0, ${y * speed}px, 0)`;
+        });
+        // las fotos se deslizan suavemente dentro de su marco mientras haces scroll
+        const vh = window.innerHeight;
+        photoEls.forEach(img => {
+          const r = img.parentElement.getBoundingClientRect();
+          if (r.bottom < 0 || r.top > vh) return;
+          const p = (r.top + r.height / 2) / vh - 0.5; // -0.5 .. 0.5
+          img.style.setProperty('--py', `${(p * -r.height * 0.22).toFixed(1)}px`);
         });
       }
       ticking = false;
