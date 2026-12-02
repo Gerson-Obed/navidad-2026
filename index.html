@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sesiones 2026 · Una Navidad para recordar</title>
+  <meta name="description" content="Sesiones de fotos navideñas 2026. Paquetes Ilusión y Magia, PET friendly. Reserva por WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Símbolos SVG reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="paw" viewBox="0 0 24 24">
+      <ellipse cx="6" cy="9" rx="2.2" ry="2.9"/>
+      <ellipse cx="10" cy="5.2" rx="2.2" ry="2.9"/>
+      <ellipse cx="14" cy="5.2" rx="2.2" ry="2.9"/>
+      <ellipse cx="18" cy="9" rx="2.2" ry="2.9"/>
+      <path d="M12 11c-3 0-6 3.6-6 6.4C6 19.6 7.8 21 9.6 21c1 0 1.6-.5 2.4-.5s1.4.5 2.4.5c1.8 0 3.6-1.4 3.6-3.6C18 14.6 15 11 12 11z"/>
+    </symbol>
+  </svg>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a href="#inicio" class="nav__brand">Sesiones <span>2026</span></a>
+    <nav class="nav__links">
+      <a href="#paquetes">Paquetes</a>
+      <a href="#pet-friendly">Pet friendly</a>
+      <a href="#galeria">Galería</a>
+      <a href="#reserva" class="nav__cta">Reservar</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="lights" aria-hidden="true"></div>
+    <div class="orn orn--tl" data-speed="-0.10" aria-hidden="true"><span class="bauble"></span></div>
+    <div class="orn orn--tr" data-speed="0.12" aria-hidden="true"><span class="bauble bauble--sm"></span></div>
+    <div class="orn orn--bl" data-speed="-0.16" aria-hidden="true"><span class="bauble bauble--sm"></span></div>
+
+    <div class="hero__card reveal" data-anim="zoom">
+      <p class="eyebrow eyebrow--lines">Sesiones · 2026</p>
+      <h1 class="hero__title">
+        <span class="line" style="--d:.15s"><em class="script">Una Navidad</em></span>
+        <span class="line" style="--d:.45s"><span class="big">PARA</span></span>
+        <span class="line" style="--d:.7s"><span class="big">RECORDAR</span></span>
+      </h1>
+      <div class="divider" aria-hidden="true"><span>✦</span></div>
+      <p class="hero__tagline">Captura la magia de los momentos que más importan.</p>
+      <a href="#paquetes" class="ribbon-btn">Conoce nuestros paquetes</a>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">Desliza ↓</div>
+  </section>
+
+  <!-- PAQUETES -->
+  <section class="section" id="paquetes">
+    <header class="section__head reveal" data-anim="up">
+      <p class="eyebrow eyebrow--lines">Elige tu recuerdo</p>
+      <h2>Nuestros <em>paquetes</em></h2>
+      <p class="lead">Dos formas de vivir la Navidad frente a la cámara.</p>
+    </header>
+
+    <div class="packages" data-stagger>
+      <!-- Ilusión -->
+      <div class="reveal" data-anim="left">
+        <article class="pkg" data-tilt>
+          <div class="pkg__photo">
+            <img src="img/foto-01.jpg" width="1280" height="853" alt="Familia con su perro junto al árbol de Navidad" loading="lazy">
+          </div>
+          <div class="pkg__body">
+            <p class="eyebrow">Paquete</p>
+            <h3>Ilusión</h3>
+            <p class="price"><span class="cur">Q</span>350<sup>.00</sup></p>
+            <ul class="feats">
+              <li>5 fotografías digitales y 1 impresa <small>(4×6 pulgadas)</small></li>
+              <li>20 min de sesión</li>
+              <li>1 set</li>
+              <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> PET friendly</li>
+            </ul>
+            <button class="btn btn--red" type="button" data-choose="Ilusión (Q350)">Reservar Ilusión</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Magia -->
+      <div class="reveal" data-anim="right">
+        <article class="pkg pkg--featured" data-tilt>
+          <div class="pkg__photo">
+            <img src="img/foto-07.jpg" width="1400" height="933" alt="Pareja sonriendo con su perro frente al árbol de Navidad" loading="lazy">
+          </div>
+          <div class="pkg__body">
+            <p class="eyebrow">Paquete</p>
+            <h3>Magia</h3>
+            <p class="price"><span class="cur">Q</span>500</p>
+            <ul class="feats">
+              <li>8 fotografías y 2 impresas <small>(4×6 pulgadas)</small></li>
+              <li>45 min de sesión</li>
+              <li>1 set</li>
+              <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> PET friendly</li>
+            </ul>
+            <button class="btn btn--red" type="button" data-choose="Magia (Q500)">Reservar Magia</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PET FRIENDLY -->
+  <section class="section section--pet" id="pet-friendly">
+    <div class="pet">
+      <div class="pet__text reveal" data-anim="left">
+        <p class="eyebrow">Incluido en Ilusión y Magia</p>
+        <h2>¿Qué es <em>PET friendly</em>?</h2>
+        <p>Quiere decir que tu mascota es bienvenida en tu sesión. Puede estar contigo en las fotos, ser parte de la familia en el recuerdo y acompañarlos durante toda la sesión.</p>
+        <ul class="pet__list">
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Tu mascota es protagonista: aparece en las fotos junto a ustedes.</li>
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Puedes llevarla con su pañoleta, gorrito o suéter navideño.</li>
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Lleva su correa y un premio o juguete favorito para que se sienta tranquila.</li>
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Avísanos si tu mascota es nerviosa y nos adaptamos a su ritmo.</li>
+        </ul>
+      </div>
+
+      <div class="pet__photos reveal" data-anim="right">
+        <figure class="pet__pic pet__pic--a">
+          <img src="img/foto-05.jpg" width="933" height="1400" alt="Perro con suéter verde y pañoleta roja" loading="lazy">
+        </figure>
+        <figure class="pet__pic pet__pic--b">
+          <img src="img/foto-02.jpg" width="1280" height="853" alt="Perro gris mirando hacia arriba con pañoleta navideña" loading="lazy">
+        </figure>
+        <div class="badge" aria-hidden="true">
+          <span>PET</span><span>friendly</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section section--dark" id="galeria">
+    <header class="section__head reveal" data-anim="up">
+      <p class="eyebrow eyebrow--lines">Momentos reales</p>
+      <h2>Así se ven <em>nuestras sesiones</em></h2>
+    </header>
+
+    <div class="gallery" data-stagger>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-01.jpg" width="1280" height="853" alt="Familia con su perro junto al árbol" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-02.jpg" width="1280" height="853" alt="Perro mirando hacia arriba con pañoleta navideña" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-03.jpg" width="1400" height="933" alt="Perro con pañoleta frente al árbol iluminado" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-04.jpg" width="1280" height="853" alt="Perro de frente con pañoleta roja" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-05.jpg" width="933" height="1400" alt="Perro con suéter verde y pañoleta" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-06.jpg" width="1400" height="933" alt="Perro sentado sobre cojín junto al árbol" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-07.jpg" width="1400" height="933" alt="Pareja con su perro frente al árbol" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-08.jpg" width="1400" height="933" alt="Pareja con peluche de galleta de jengibre" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-09.jpg" width="853" height="1280" alt="Pareja abrazando peluches navideños" loading="lazy"></button>
+      <button class="gal__item reveal" data-anim="zoom" type="button"><img src="img/foto-10.jpg" width="1280" height="853" alt="Pareja sonriendo con peluche navideño" loading="lazy"></button>
+    </div>
+  </section>
+
+  <!-- RESERVA -->
+  <section class="section section--form" id="reserva">
+    <div class="card-paper reveal" data-anim="zoom">
+      <header class="card-paper__head">
+        <p class="eyebrow eyebrow--lines">Apártate tu lugar</p>
+        <h2>Reserva tu <em>sesión</em></h2>
+        <p class="lead">Llena el formulario y se abrirá WhatsApp con tus datos listos para enviar.</p>
+      </header>
+
+      <form id="bookingForm" class="form">
+        <label>Nombre completo
+          <input name="nombre" required autocomplete="name">
+        </label>
+        <label>WhatsApp / teléfono
+          <input name="telefono" type="tel" inputmode="tel" required autocomplete="tel">
+        </label>
+        <label>¿Cuántas personas?
+          <input name="personas" type="number" min="1" max="15" value="2" required>
+        </label>
+        <label>Paquete
+          <select name="paquete" id="paquete" required>
+            <option value="">Selecciona un paquete…</option>
+            <option value="Ilusión (Q350)">Ilusión · Q350</option>
+            <option value="Magia (Q500)">Magia · Q500</option>
+          </select>
+        </label>
+
+        <fieldset class="radio-group">
+          <legend>¿Vienen con mascotas?</legend>
+          <label><input type="radio" name="mascotas" value="No" checked> No</label>
+          <label><input type="radio" name="mascotas" value="Sí"> Sí</label>
+        </fieldset>
+
+        <label class="pet-detail" hidden>¿Cuántas y de qué tipo?
+          <input name="detalle_mascotas" placeholder="Ej. 1 perro mediano">
+        </label>
+
+        <label>Fecha preferida <span class="opt">(opcional)</span>
+          <input name="fecha" type="date">
+        </label>
+
+        <button type="submit" class="btn btn--green btn--block">Enviar por WhatsApp</button>
+      </form>
+
+      <div class="account">
+        <p class="account__title">Para reservar, deposita a la cuenta</p>
+        <p><strong>Banco:</strong> <!-- EDITAR --> [BANCO]</p>
+        <p><strong>No. de cuenta:</strong> <span class="account__num" id="cuenta">[NÚMERO DE CUENTA]</span>
+          <button class="copy" id="copyBtn" type="button">Copiar</button></p>
+        <p><strong>A nombre de:</strong> [NOMBRE DE LA CUENTA]</p>
+        <p class="small">Envíanos el comprobante por WhatsApp para confirmar tu fecha.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section section--contact" id="contacto">
+    <header class="section__head reveal" data-anim="up">
+      <p class="eyebrow eyebrow--lines">Hablemos</p>
+      <h2>¿Tienes <em>dudas</em>?</h2>
+      <p class="lead">Escríbenos o llámanos y te ayudamos a elegir tu paquete.</p>
+    </header>
+
+    <div class="contact-grid" data-stagger>
+      <a class="btn btn--wa reveal" data-anim="up" href="https://wa.me/50254770548" target="_blank" rel="noopener">WhatsApp · 5477 0548</a>
+      <a class="btn btn--wa reveal" data-anim="up" href="https://wa.me/50241496926" target="_blank" rel="noopener">WhatsApp · 4149 6926</a>
+      <a class="btn btn--wa reveal" data-anim="up" href="https://wa.me/50249541264" target="_blank" rel="noopener">WhatsApp · 4954 1264</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Sesiones 2026 · Una Navidad para recordar</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog id="lightbox" class="lightbox">
+    <img src="" alt="">
+    <button class="lightbox__close" type="button" aria-label="Cerrar">✕</button>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
