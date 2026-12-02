@@ -144,19 +144,6 @@
     window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
   });
 
-  /* ---------- Copiar número de cuenta ---------- */
-  const copyBtn = document.getElementById('copyBtn');
-  copyBtn.addEventListener('click', async () => {
-    const txt = document.getElementById('cuenta').textContent.trim();
-    try {
-      await navigator.clipboard.writeText(txt);
-      copyBtn.textContent = '¡Copiado!';
-    } catch (_) {
-      copyBtn.textContent = 'No se pudo';
-    }
-    setTimeout(() => { copyBtn.textContent = 'Copiar'; }, 1800);
-  });
-
   /* ---------- Galería + lightbox ---------- */
   const dlg = document.getElementById('lightbox');
   const dImg = dlg.querySelector('img');
